@@ -5,16 +5,6 @@
   ],
   "files": [
     {
-      "path": "resourcepacks/Cuboborg-ResourcePack.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/Cuboborg-ResourcePack.zip",
-      "sha1": "5a3631a5955b3aa4997ace5e2d25c7b5cedea7c1"
-    },
-    {
-      "path": "resourcepacks/FTBQuests-fondo-transparente-pack.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/FTBQuests-fondo-transparente-pack.zip",
-      "sha1": "dabb3ec7a93ec7ebcb237004635bbc43bc3d8105"
-    },
-    {
       "path": "resourcepacks/GulagPack.zip",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/GulagPack.zip",
       "sha1": "13a97ec8edda8dd93009a57d217d499b066950dc"
@@ -22,37 +12,12 @@
     {
       "path": "resourcepacks/MusicaRetogulag.zip",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/MusicaRetogulag.zip",
-      "sha1": "b89269dbbc46bf008610c7df67e068fbf7542cd2"
-    },
-    {
-      "path": "resourcepacks/pantallaretogulagvi.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/pantallaretogulagvi.zip",
-      "sha1": "c9a539223296875619158f8d3b5e890ae6d82dd7"
-    },
-    {
-      "path": "resourcepacks/pantalla_retogulag_VI.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/pantalla_retogulag_VI.zip",
-      "sha1": "db7a3222a413f3a877c2a4440d047351dda94b5f"
-    },
-    {
-      "path": "resourcepacks/RP-002 WaitingScreen - ClubPala.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/RP-002%20WaitingScreen%20-%20ClubPala.zip",
-      "sha1": "ee527494b7cfa715779d7b0881210ba683dbac35"
+      "sha1": "9105329e93b9c0cefaecb6db7be4a2699000acab"
     },
     {
       "path": "resourcepacks/ruletasRP.zip",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/ruletasRP.zip",
       "sha1": "2e36975e6537c7ec05bfbe8b07d9b07ec01429c2"
-    },
-    {
-      "path": "resourcepacks/Telefusion-ResourcePack.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/Telefusion-ResourcePack.zip",
-      "sha1": "cb369f2ee91c92388473cbdd01a66f2abe4bcefb"
-    },
-    {
-      "path": "resourcepacks/Terrify_CirculoMagico_ResourcePack.zip",
-      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/Terrify_CirculoMagico_ResourcePack.zip",
-      "sha1": "cab1fed79d4bdf061ec6c28ce19a26918f0de52d"
     },
     {
       "path": "resourcepacks/test.zip",
