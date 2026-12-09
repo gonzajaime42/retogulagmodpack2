@@ -14,13 +14,11 @@
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/MusicaRetogulag.zip",
       "sha1": "9105329e93b9c0cefaecb6db7be4a2699000acab"
     },
-    
     {
       "path": "resourcepacks/DulceAzar2.zip",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/DulceAzar2.zip",
       "sha1": "e1b3c9e41784b1785fd2d6383ce959c233eea63f"
     },
-
     {
       "path": "resourcepacks/ruletasRP.zip",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/ruletasRP.zip",
@@ -575,6 +573,11 @@
       "path": "config/fancymenu/layout_editor/widget/element_layer_control.lewidget",
       "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/config/fancymenu/layout_editor/widget/element_layer_control.lewidget",
       "sha1": "a87d9eee1c6d38726797d4e611b3ce976cade110"
+    },
+    {
+      "path": "resourcepacks/AnimaFinalPack.zip",
+      "url": "https://raw.githubusercontent.com/gonzajaime42/retogulagmodpack2/main/retogulag/resourcepacks/AnimaFinalPack.zip",
+      "sha1": "8ac93317d97884d38c32cf8e6d1c4211cec1a0bc"
     }
   ]
 }
